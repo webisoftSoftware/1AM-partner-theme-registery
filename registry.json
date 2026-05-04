@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "partners": [
+    {
+      "id": "ascend",
+      "name": "Ascend Markets",
+      "author": "Ascend Markets × 1AM",
+      "tagline": "Ascend Markets × 1AM co-brand",
+      "shortLabel": "ASCEND",
+      "logoId": "ascend",
+      "baseTheme": "ember",
+      "fontPack": "classic",
+      "palettes": {
+        "light": {
+          "accent": "#F35233",
+          "accentSoft": "#3A1410",
+          "canvas": "#0A0A0A",
+          "surface": "#111014",
+          "surfaceAlt": "#1A171C",
+          "header": "#0A0A0A"
+        },
+        "dark": {
+          "accent": "#F35233",
+          "accentSoft": "#3A1410",
+          "canvas": "#0A0A0A",
+          "surface": "#111014",
+          "surfaceAlt": "#1A171C",
+          "header": "#0A0A0A"
+        }
+      }
+    }
+  ]
+}
